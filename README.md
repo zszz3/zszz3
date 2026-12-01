@@ -32,30 +32,6 @@
       <br /><sub>A desktop companion: tell the pet what you want, and it dispatches Pi, Codex, Claude Code and other agents, then reports back.</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zszz3/Pi-Jev-Guide"><b>Pi-Jev-Guide</b></a>&nbsp;
-      <img alt="Pi-Jev-Guide stars" src="https://img.shields.io/github/stars/zszz3/Pi-Jev-Guide?style=flat-square&logo=github&label=&color=6D5BD0" />
-      <br /><sub>Pi Coding Agent plugin with configurable rules, risk checks, output redaction and missing-verification reminders.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zszz3/multi-agent-chat"><b>multi-agent-chat</b></a>&nbsp;
-      <img alt="multi-agent-chat stars" src="https://img.shields.io/github/stars/zszz3/multi-agent-chat?style=flat-square&logo=github&label=&color=6D5BD0" />
-      <br /><sub>Local-first Electron workbench for multi-runtime chats, reusable agents, workflows, scheduled runs, MCP and evals.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zszz3/AgentKeel"><b>AgentKeel</b></a>&nbsp;
-      <img alt="AgentKeel stars" src="https://img.shields.io/github/stars/zszz3/AgentKeel?style=flat-square&logo=github&label=&color=6D5BD0" />
-      <br /><sub>An agent runtime written from scratch in Go to learn Agent Infra: crash recovery by event replay, then sandboxes and scheduling.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zszz3/lark-better-work"><b>lark-better-work</b></a>&nbsp;
-      <img alt="lark-better-work stars" src="https://img.shields.io/github/stars/zszz3/lark-better-work?style=flat-square&logo=github&label=&color=6D5BD0" />
-      <br /><sub>Reusable Feishu / Lark skills for tech writing, editable diagrams and weekly reports built from agent sessions.</sub>
-    </td>
-  </tr>
 </table>
 
 ## 🤝 Open Source Contributions
@@ -64,8 +40,6 @@
 | --- | --- | --- | --- |
 | [**vastsa/PI-Desktop**](https://github.com/vastsa/PI-Desktop/pulls?q=is%3Apr+is%3Amerged+author%3Azszz3) | Local-first AI coding agent desktop (Electron + Rust host core) | <img alt="PI-Desktop stars" src="https://img.shields.io/github/stars/vastsa/PI-Desktop?style=flat-square&logo=github&label=&color=58A6FF" /> | <img alt="Merged PRs in PI-Desktop" src="https://img.shields.io/github/issues-search?query=repo%3Avastsa%2FPI-Desktop%20is%3Apr%20is%3Amerged%20author%3Azszz3&style=flat-square&label=merged&color=2EA043" /> |
 | [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Azszz3) | Lifelong personalized tutoring with AI agents | <img alt="DeepTutor stars" src="https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat-square&logo=github&label=&color=58A6FF" /> | <img alt="Merged PRs in DeepTutor" src="https://img.shields.io/github/issues-search?query=repo%3AHKUDS%2FDeepTutor%20is%3Apr%20is%3Amerged%20author%3Azszz3&style=flat-square&label=merged&color=2EA043" /> |
-| [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr+is%3Amerged+author%3Azszz3) | Make every team AI native | <img alt="teamai-cli stars" src="https://img.shields.io/github/stars/Tencent/teamai-cli?style=flat-square&logo=github&label=&color=58A6FF" /> | <img alt="Merged PRs in teamai-cli" src="https://img.shields.io/github/issues-search?query=repo%3ATencent%2Fteamai-cli%20is%3Apr%20is%3Amerged%20author%3Azszz3&style=flat-square&label=merged&color=2EA043" /> |
-| [**awesome-dsh-plugin**](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pulls?q=is%3Apr+is%3Amerged+author%3Azszz3) | A curated list of plugins for DeepSeek Harness | <img alt="awesome-dsh-plugin stars" src="https://img.shields.io/github/stars/awesome-dsh-plugin/awesome-dsh-plugin?style=flat-square&logo=github&label=&color=58A6FF" /> | <img alt="Merged PRs in awesome-dsh-plugin" src="https://img.shields.io/github/issues-search?query=repo%3Aawesome-dsh-plugin%2Fawesome-dsh-plugin%20is%3Apr%20is%3Amerged%20author%3Azszz3&style=flat-square&label=merged&color=2EA043" /> |
 
 ## 📊 GitHub Stats
 
