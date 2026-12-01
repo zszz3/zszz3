@@ -18,12 +18,12 @@
 
 ---
 
-## lmao
+## GitHub Stats
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zszz3/zszz3/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zszz3/zszz3/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/zszz3/zszz3/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zszz3/zszz3/output/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zszz3/zszz3/output/stats.svg" />
+  <img alt="wojiecihuo's GitHub stats" src="https://raw.githubusercontent.com/zszz3/zszz3/output/stats.svg" />
 </picture>
 
 ---
