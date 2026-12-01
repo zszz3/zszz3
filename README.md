@@ -16,8 +16,6 @@
 - 🏫 **Southeast University** · Nanjing, China
 - 🎯 **Focus:** RD · AI Agents · 3D Gaussian Splatting
 - 🛠️ **Building:** local-first desktop tools that manage, run and observe AI coding agents
-- 🌱 **Learning:** Agent Infra — writing an agent runtime in Go from scratch ([AgentKeel](https://github.com/zszz3/AgentKeel))
-- 📝 **Blog:** [wojiecihuo.cn](https://wojiecihuo.cn) — 做有趣的 Agent 系列产品，欢迎找我一起交流
 
 ## 🚀 Projects
 
