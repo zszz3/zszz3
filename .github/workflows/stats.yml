@@ -9,10 +9,10 @@ permissions:
   contents: write
 
 env:
-  STATS_OPTS: show_icons=true&hide_border=true&include_all_commits=true&card_width=495&custom_title=GitHub%20Stats
-  LANGS_OPTS: layout=compact&langs_count=8&hide_border=true&card_width=495&size_weight=0.5&count_weight=0.5
-  LIGHT: title_color=6D5BD0&icon_color=6D5BD0&ring_color=6D5BD0&text_color=24292F&bg_color=FFFFFF
-  DARK: title_color=A78BFA&icon_color=79C0FF&ring_color=A78BFA&text_color=C9D1D9&bg_color=0D1117
+  STATS_OPTS: show_icons=true&include_all_commits=true&card_width=495&custom_title=GitHub%20Stats
+  LANGS_OPTS: layout=compact&langs_count=8&card_width=495&size_weight=0.5&count_weight=0.5&hide=css,html,shaderlab,scss,less
+  LIGHT: title_color=6D5BD0&icon_color=6D5BD0&ring_color=6D5BD0&text_color=24292F&bg_color=FFFFFF&border_color=D0D7DE
+  DARK: title_color=A78BFA&icon_color=79C0FF&ring_color=A78BFA&text_color=C9D1D9&bg_color=0D1117&border_color=30363D
 
 jobs:
   generate:
