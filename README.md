@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="wojiecihuo — Building local-first tools for AI coding agents" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:6D5BD0,100:58A6FF&text=wojiecihuo&fontColor=FFFFFF&fontSize=56&fontAlignY=36&desc=Building%20local-first%20tools%20for%20AI%20coding%20agents&descSize=18&descAlignY=58" />
+<img width="100%" alt="wojiecihuo — Building Agent 产品，模型增长之外的事情" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:6D5BD0,100:58A6FF&text=wojiecihuo&fontColor=FFFFFF&fontSize=56&fontAlignY=36&desc=Building%20Agent%20%E4%BA%A7%E5%93%81%EF%BC%8C%E6%A8%A1%E5%9E%8B%E5%A2%9E%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9A%84%E4%BA%8B%E6%83%85&descSize=18&descAlignY=58" />
 
 <img alt="Hi, I'm wojiecihuo 👋 · RD · AI Agents · 3D Gaussian Splatting" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&height=40&lines=Hi%2C+I'm+wojiecihuo+%F0%9F%91%8B;RD+%C2%B7+AI+Agents+%C2%B7+3D+Gaussian+Splatting;Let's+build+fun+AI+Agent+products+together!" />
 
