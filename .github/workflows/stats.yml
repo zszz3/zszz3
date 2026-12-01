@@ -1,4 +1,4 @@
-name: Generate GitHub stats card
+name: Generate profile cards
 
 on:
   schedule:
@@ -7,6 +7,12 @@ on:
 
 permissions:
   contents: write
+
+env:
+  STATS_OPTS: show_icons=true&hide_border=true&include_all_commits=true&card_width=495&custom_title=GitHub%20Stats
+  LANGS_OPTS: layout=compact&langs_count=8&hide_border=true&card_width=495&size_weight=0.5&count_weight=0.5
+  LIGHT: title_color=6D5BD0&icon_color=6D5BD0&ring_color=6D5BD0&text_color=24292F&bg_color=FFFFFF
+  DARK: title_color=A78BFA&icon_color=79C0FF&ring_color=A78BFA&text_color=C9D1D9&bg_color=0D1117
 
 jobs:
   generate:
@@ -18,7 +24,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&include_all_commits=true
+          options: username=${{ github.repository_owner }}&${{ env.STATS_OPTS }}&${{ env.LIGHT }}
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -27,8 +33,26 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&include_all_commits=true&theme=github_dark
+          options: username=${{ github.repository_owner }}&${{ env.STATS_OPTS }}&${{ env.DARK }}
           path: dist/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate light top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&${{ env.LANGS_OPTS }}&${{ env.LIGHT }}
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate dark top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&${{ env.LANGS_OPTS }}&${{ env.DARK }}
+          path: dist/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
