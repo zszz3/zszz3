@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="wojiecihuo — Building local-first tools for AI coding agents" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:6D5BD0,100:58A6FF&text=wojiecihuo&fontColor=FFFFFF&fontSize=56&fontAlignY=36&desc=Building%20local-first%20tools%20for%20AI%20coding%20agents&descSize=18&descAlignY=58&animation=fadeIn" />
+<img width="100%" alt="wojiecihuo — Building local-first tools for AI coding agents" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:6D5BD0,100:58A6FF&text=wojiecihuo&fontColor=FFFFFF&fontSize=56&fontAlignY=36&desc=Building%20local-first%20tools%20for%20AI%20coding%20agents&descSize=18&descAlignY=58" />
 
 <img alt="Hi, I'm wojiecihuo 👋 · RD · AI Agents · 3D Gaussian Splatting" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&height=40&lines=Hi%2C+I'm+wojiecihuo+%F0%9F%91%8B;RD+%C2%B7+AI+Agents+%C2%B7+3D+Gaussian+Splatting;Let's+build+fun+AI+Agent+products+together!" />
 
@@ -81,8 +81,8 @@
     <img width="48%" alt="Most used languages" src="https://raw.githubusercontent.com/zszz3/zszz3/output/top-langs.svg" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=zszz3&card_width=990&background=0D1117&border=30363D&stroke=30363D&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=79C0FF&sideNums=C9D1D9&currStreakNum=C9D1D9&dates=8B949E" />
-    <img width="97%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=zszz3&card_width=990&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=6D5BD0&fire=6D5BD0&currStreakLabel=6D5BD0&sideLabels=6D5BD0&sideNums=24292F&currStreakNum=24292F&dates=57606A" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=zszz3&disable_animations=true&card_width=990&background=0D1117&border=30363D&stroke=30363D&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=79C0FF&sideNums=C9D1D9&currStreakNum=C9D1D9&dates=8B949E" />
+    <img width="97%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=zszz3&disable_animations=true&card_width=990&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=6D5BD0&fire=6D5BD0&currStreakLabel=6D5BD0&sideLabels=6D5BD0&sideNums=24292F&currStreakNum=24292F&dates=57606A" />
   </picture>
 </p>
 
