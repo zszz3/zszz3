@@ -32,14 +32,21 @@
       <br /><sub>A desktop companion: tell the pet what you want, and it dispatches Pi, Codex, Claude Code and other agents, then reports back.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/vastsa/PI-Desktop"><b>PI-Desktop</b></a>&nbsp;
+      <img alt="PI-Desktop stars" src="https://img.shields.io/github/stars/vastsa/PI-Desktop?style=flat-square&logo=github&label=&color=58A6FF" />
+      <a href="https://github.com/vastsa/PI-Desktop/pulls?q=is%3Apr+is%3Amerged+author%3Azszz3"><img alt="My merged PRs in PI-Desktop" src="https://img.shields.io/github/issues-search?query=repo%3Avastsa%2FPI-Desktop%20is%3Apr%20is%3Amerged%20author%3Azszz3&style=flat-square&label=my%20merged%20PRs&color=2EA043" /></a>
+      <br /><sub>Contributor · Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HKUDS/DeepTutor"><b>DeepTutor</b></a>&nbsp;
+      <img alt="DeepTutor stars" src="https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat-square&logo=github&label=&color=58A6FF" />
+      <a href="https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Azszz3"><img alt="My merged PRs in DeepTutor" src="https://img.shields.io/github/issues-search?query=repo%3AHKUDS%2FDeepTutor%20is%3Apr%20is%3Amerged%20author%3Azszz3&style=flat-square&label=my%20merged%20PRs&color=2EA043" /></a>
+      <br /><sub>Contributor · Lifelong personalized tutoring powered by AI agents.</sub>
+    </td>
+  </tr>
 </table>
-
-## 🤝 Open Source Contributions
-
-| Repository | What it is | Stars | My merged PRs |
-| --- | --- | --- | --- |
-| [**vastsa/PI-Desktop**](https://github.com/vastsa/PI-Desktop/pulls?q=is%3Apr+is%3Amerged+author%3Azszz3) | Local-first AI coding agent desktop (Electron + Rust host core) | <img alt="PI-Desktop stars" src="https://img.shields.io/github/stars/vastsa/PI-Desktop?style=flat-square&logo=github&label=&color=58A6FF" /> | <img alt="Merged PRs in PI-Desktop" src="https://img.shields.io/github/issues-search?query=repo%3Avastsa%2FPI-Desktop%20is%3Apr%20is%3Amerged%20author%3Azszz3&style=flat-square&label=merged&color=2EA043" /> |
-| [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Azszz3) | Lifelong personalized tutoring with AI agents | <img alt="DeepTutor stars" src="https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat-square&logo=github&label=&color=58A6FF" /> | <img alt="Merged PRs in DeepTutor" src="https://img.shields.io/github/issues-search?query=repo%3AHKUDS%2FDeepTutor%20is%3Apr%20is%3Amerged%20author%3Azszz3&style=flat-square&label=merged&color=2EA043" /> |
 
 ## 📊 GitHub Stats
 
