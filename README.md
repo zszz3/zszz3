@@ -2,8 +2,8 @@
 
 - 🏫 **Southeast University** · Nanjing, China · Class of 2027
 - 🎯 **Focus:** RD · AI Agents · Agent Infra · 3D Gaussian Splatting
-- 📫 **Open to:** full-time roles in AI Agent / LLM application engineering — reach me at [1421085859@qq.com](mailto:1421085859@qq.com)
-
+**- 📫 Open to: full-time roles in AI Agent / LLM application engineering — reach me at [1421085859@qq.com](mailto:1421085859@qq.com)
+**
 ## 💼 Experience
 
 - <img src="https://raw.githubusercontent.com/zszz3/zszz3/main/assets/logos/stepfun.png" width="20" height="20" align="center" />&nbsp; **StepFun** · Post-training Data Pipelines, focusing on Game & 3D
