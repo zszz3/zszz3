@@ -3,9 +3,9 @@
 - 🎯 **Focus:** RD · AI Agents · Agent Infra · 3D Gaussian Splatting
 - 📫 **Open to: full-time roles in AI Agent / LLM application engineering — reach me at [1421085859@qq.com](mailto:1421085859@qq.com)**
 ## 💼 Experience
-- **StepFun** · Post-training Data Pipelines, focusing on Game & 3D
-- **ByteDance** · AI Agent Development Intern, Douyin E-commerce
-- **Baidu AI Cloud** · Backend Development Intern
+- **StepFun(Intern)** · Post-training Data Pipelines, focusing on Game & 3D
+- **ByteDance(Intern)** · AI Agent Development, Douyin E-commerce
+- **Baidu AI Cloud(Intern)** · Backend Development 
 - **ACM** · ICPC Asia Regional Bronze Medal · CCPC Invitational Silver Medal
 ## 🚀 The Projects That I Personally Like the Most
 - **Owner** · [AgentRecall](https://github.com/zszz3/AgentRecall) (500+ stars) - One workbench for sessions from Claude Code, Codex, Gemini CLI, Pi and more: trajectory & context analysis, a local model gateway, Skills / MCP management
