@@ -6,10 +6,10 @@
 
 ## 💼 Experience
 
-- <img src="https://raw.githubusercontent.com/zszz3/zszz3/main/assets/logos/stepfun.png" width="20" height="20" align="center" />&nbsp; **StepFun** · Post-training Data Pipelines, focusing on Game & 3D
-- <img src="https://raw.githubusercontent.com/zszz3/zszz3/main/assets/logos/bytedance.png" width="20" height="20" align="center" />&nbsp; **ByteDance** · AI Agent Development Intern, Douyin E-commerce
-- <img src="https://raw.githubusercontent.com/zszz3/zszz3/main/assets/logos/baidu.png" width="20" height="20" align="center" />&nbsp; **Baidu AI Cloud** · Backend Development Intern
-- <img src="https://raw.githubusercontent.com/zszz3/zszz3/main/assets/logos/icpc.png" width="20" height="20" align="center" />&nbsp; **ACM** · ICPC Asia Regional Bronze Medal · CCPC Invitational Silver Medal
+- **StepFun** · Post-training Data Pipelines, focusing on Game & 3D
+- **ByteDance** · AI Agent Development Intern, Douyin E-commerce
+- **Baidu AI Cloud** · Backend Development Intern
+- **ACM** · ICPC Asia Regional Bronze Medal · CCPC Invitational Silver Medal
 
 ## 🚀 Projects
 
